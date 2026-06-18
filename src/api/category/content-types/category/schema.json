@@ -12,8 +12,8 @@
   },
   "pluginOptions": {},
   "attributes": {
-    "name": {
-      "type": "string"
+    "Saree": {
+      "type": "text"
     },
     "slug": {
       "type": "uid"
